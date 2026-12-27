@@ -71,13 +71,16 @@ artifacts:
   heartbeat/2026-12-18.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-25.yml:
+    method: unknown
+    evidence: no authorship recorded
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-12-12T092833.yml:
+  kin/checks-2026-12-21T140332.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -146,6 +149,12 @@ artifacts:
   kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-20T005209.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-21T140332.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/proofdraw-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -181,9 +190,24 @@ artifacts:
   openapi/proofdraw-verification-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/proofdraw-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/proofdraw-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/proofdraw-auth-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/proofdraw-draws-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/proofdraw-system-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/proofdraw-verification-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/proofdraw-packages.yml:
     method: searched
     evidence: declared in the artifact
